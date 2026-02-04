@@ -12,7 +12,14 @@ pip install -r requirements.txt
 
 2) Download a Vosk small model and unpack under `backend/models/` or set `VOSK_MODEL_PATH` env var.
 
-Model example:
+   NOTE: the model directory is excluded from the repository to avoid large binary files. A downloader script is provided:
+
+   ```powershell
+   cd backend
+   .\download_model.ps1
+   ```
+
+Model example and alternate downloads:
 https://alphacephei.com/vosk/models
 
 3) Run the server
